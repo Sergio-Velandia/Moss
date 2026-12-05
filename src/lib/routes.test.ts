@@ -10,7 +10,7 @@ const existing = new Set(knowledgeItems.map((i) => i.id))
 const raw = import.meta.glob<string>(['/src/**/*.{ts,tsx}', '!/src/**/*.test.ts'], { eager: true, query: '?raw', import: 'default' })
 
 describe('rutas publicadas', () => {
-  it('son siete, en su orden, y todas cumplen las reglas', () => {
+  it('son diez, en su orden, y todas cumplen las reglas', () => {
     expect(routeDocs.map((r) => r.slug)).toEqual([
       'n8n-de-cero-a-produccion',
       'css-y-tailwind',
@@ -19,6 +19,9 @@ describe('rutas publicadas', () => {
       'publicar-y-mantener-un-sitio',
       'firebase-sin-backend',
       'movimiento-web',
+      'power-bi-de-los-datos-al-informe',
+      'csharp-desde-los-tipos',
+      'dotnet-una-api-de-verdad',
     ])
     for (const r of routeDocs) expect(validateRoute(r, existing), r.id).toEqual([])
   })
@@ -108,7 +111,7 @@ describe('progreso guardado', () => {
 
 describe('integración', () => {
   it('el Herbario indexa las rutas y el tablero no las cuenta', () => {
-    expect(knowledgeItems.filter((i) => i.type === 'route')).toHaveLength(7)
+    expect(knowledgeItems.filter((i) => i.type === 'route')).toHaveLength(10)
     expect(getGardenItems().some((i) => i.id.startsWith('route/'))).toBe(false)
   })
 
