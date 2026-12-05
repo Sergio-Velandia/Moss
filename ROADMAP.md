@@ -47,9 +47,14 @@ El lote 1 (botones, tarjetas y chips) está publicado. Se anuncian en la portada
 - [ ] Piezas para la ruta de Firebase, sin Firebase: el traductor de errores de Authentication, el contador como torniquete (qué acepta la regla al crear, borrar o «poner en 0»), los estados de la sesión (anónima, pendiente y activa), un validador de campos con `hasOnly` y `hasAll`, y la tabla de «debilitar una condición y ver qué prueba cae».
 - [ ] Ajustar la pantalla de entrada de Moss según su propia hoja de tiempos ([Dirección de secuencia](https://sergio-velandia.dev/Moss/manual/movimiento/direccion-de-secuencia/)): separar los granos del nombre y darle un reposo de verdad antes de la salida, que hoy es de 80 ms.
 
+### Power BI, C# y .NET
+
+- [ ] Las nueve guías de estas rutas son **guías de estudio**: salen de la documentación oficial, con datos ficticios. Cuando una se aplique en un proyecto real, se le suma su «Así lo hice yo» y se le quita el aviso.
+- [ ] Revisar las guías de .NET cuando salga .NET 12 (noviembre de 2027, según la directiva de soporte): hoy dicen .NET 10 LTS y .NET 11 STS, revisado el 5 de diciembre de 2026.
+
 ## 4. Rendimiento
 
-- [ ] Cargar el texto de cada documento solo al abrirlo. Hoy todo el contenido viaja en el JavaScript inicial (unos 300 kB, 95 kB con gzip) y crece con cada guía.
+- [ ] Cargar el texto de cada documento solo al abrirlo. Hoy el texto de todas las guías viaja en un solo chunk, `content`, que crece con cada una: pasó de 494 kB a 571 kB (190 kB con gzip) con la tanda de Power BI, C# y .NET de la v1.21.0, y ya supera el aviso de 500 kB de Vite.
 
 ## 5. Proyectos hermanos (fuera de este repositorio)
 
@@ -69,5 +74,4 @@ El lote 1 (botones, tarjetas y chips) está publicado. Se anuncian en la portada
 - Estado de error en la demo del botón con estados.
 - Una categoría de pruebas en el Manual.
 - Traducir también el contenido al inglés (por ejemplo, con archivos `.en.md` junto a los originales).
-- Feed RSS de la Bitácora.
-- Capturas de pantalla en el README.
+- Feed RSS de la Bitácora.
