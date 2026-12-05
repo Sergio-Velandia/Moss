@@ -12,6 +12,26 @@ El campo `version` de `package.json` siempre coincide con la última versión pu
 
 ## [Sin publicar]
 
+## [1.21.0] - 2026-12-05
+
+**Una tanda nueva: Power BI, C# y .NET, y un enjambre.** Las nueve guías de esta tanda son **guías de estudio**: salen de la documentación oficial de Microsoft, con datos ficticios, y lo dicen arriba, porque todavía no vienen de un proyecto publicado.
+
+### Añadido
+- Categoría **Power BI** en el Manual: el modelo en estrella, el contexto de filtro en DAX (y el porcentaje del total bien hecho) y Power Query sin sorpresas (tipos con su configuración regional, pasos que no se rompen y plegado de consultas).
+- Categoría **C#**: tipos y null (referencias que aceptan null, `?.`, `??`, `!` y `record`), LINQ sin misterio (ejecución diferida y el doble recorrido) y async y await (esperar una por una o todas a la vez, y cancelar).
+- Categoría **.NET**: una API mínima con ASP.NET Core que valida y responde bien, configuración y secretos (user-secrets, variables de entorno y opciones validadas al arrancar) y Entity Framework Core con cuidado (ver el SQL, el N+1 y `FromSql` sin inyección). Las versiones de .NET están fechadas: .NET 10 LTS y .NET 11 STS, revisado el 5 de diciembre de 2026.
+- Tres rutas de estudio: **Power BI: de los datos al informe**, **C# desde los tipos** y **.NET: una API de verdad**.
+- Cuatro piezas en el Laboratorio:
+  - **El contexto de filtro, celda por celda**, una matriz con ventas ficticias que muestra los filtros de cada celda.
+  - **LINQ paso a paso**, que recorre una consulta con generadores de JavaScript, que tienen la misma ejecución diferida.
+  - **Una por una o todas a la vez**, la línea de tiempo de `await` frente a `Task.WhenAll`.
+  - **Un enjambre que construye la interfaz**, cinco cursores que arman una página en paralelo, en la categoría Movimiento.
+- Artículo de la Bitácora **«De una referencia a una pieza»**: lo que tenía la referencia del enjambre, qué reglas del movimiento rompía y cómo quedó la pieza.
+- Resaltado de código para C#, DAX y Power Query, cargado solo cuando una guía lo usa.
+
+### Cambiado
+- `ROADMAP.md` anota quitar el aviso de guía de estudio cuando una guía se aplique en un proyecto, revisar las versiones de .NET con la próxima, y las cifras actuales del chunk de contenido, que superó el aviso de 500 kB de Vite.
+
 ## [1.20.0] - 2026-11-18
 
 **Ruta nueva: Movimiento web.** La sección que faltaba, y la que más alimenta al Laboratorio: cada concepto sale como pieza en vivo, no solo como texto.
@@ -454,7 +474,8 @@ Primera versión completa.
 - Páginas legales: términos, privacidad y protección de datos.
 - Despliegue automático en GitHub Pages con cada push a `main`.
 
-[Sin publicar]: https://github.com/Sergio-Velandia/Moss/compare/v1.20.0...HEAD
+[Sin publicar]: https://github.com/Sergio-Velandia/Moss/compare/v1.21.0...HEAD
+[1.21.0]: https://github.com/Sergio-Velandia/Moss/compare/v1.20.0...v1.21.0
 [1.20.0]: https://github.com/Sergio-Velandia/Moss/compare/v1.19.0...v1.20.0
 [1.19.0]: https://github.com/Sergio-Velandia/Moss/compare/v1.18.0...v1.19.0
 [1.18.0]: https://github.com/Sergio-Velandia/Moss/compare/v1.17.0...v1.18.0
