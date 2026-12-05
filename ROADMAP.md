@@ -74,4 +74,4 @@ El lote 1 (botones, tarjetas y chips) está publicado. Se anuncian en la portada
 - Estado de error en la demo del botón con estados.
 - Una categoría de pruebas en el Manual.
 - Traducir también el contenido al inglés (por ejemplo, con archivos `.en.md` junto a los originales).
-- Feed RSS de la Bitácora.
+- Feed RSS de la Bitácora.
