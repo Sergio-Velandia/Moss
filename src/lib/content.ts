@@ -125,12 +125,15 @@ export function parseReferences(entries: string[]): Reference[] {
 /** Nombre visible de cada carpeta del Manual: la carpeta sigue en la URL, el nombre es lo que se lee */
 export const MANUAL_CATEGORY_NAMES: Record<string, string> = {
   apis: 'APIs',
+  csharp: 'C#',
   css: 'CSS',
   despliegue: 'Publicar y mantener',
+  dotnet: '.NET',
   firebase: 'Firebase',
   git: 'Git',
   javascript: 'JavaScript',
   movimiento: 'Movimiento',
+  powerbi: 'Power BI',
   n8n: 'n8n',
   react: 'React',
   sql: 'SQL',
