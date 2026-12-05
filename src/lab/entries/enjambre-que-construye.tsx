@@ -145,7 +145,7 @@ export default function EnjambreQueConstruye() {
             <span {...atributos(p.nav2, 'texto')}>Manual</span>
           </span>
           <span {...atributos(p.boton, 'pieza')}>
-            <span className="rounded bg-ink px-1.5 py-0.5 text-bg">Entrar</span>
+            <span className="rounded bg-ink px-1.5 py-0.5 text-cream">Entrar</span>
           </span>
         </div>
         <div className="grid grid-cols-[1.3fr_0.7fr] items-center gap-2 py-3">
@@ -161,7 +161,7 @@ export default function EnjambreQueConstruye() {
             </p>
             <div className="mt-2 flex gap-1.5">
               <span {...atributos(p.b1, 'pieza')}>
-                <span className="rounded bg-ink px-1.5 py-0.5 text-bg">Empezar</span>
+                <span className="rounded bg-ink px-1.5 py-0.5 text-cream">Empezar</span>
               </span>
               <span {...atributos(p.b2, 'pieza')}>
                 <span className="rounded border border-ink/30 px-1.5 py-0.5">Ver rutas</span>
@@ -187,7 +187,7 @@ export default function EnjambreQueConstruye() {
               className={`ej-caja absolute rounded-[3px] border ${k.abierta ? 'ej-abierta' : ''}`}
               style={{ left: k.x, top: k.y, width: k.w, height: k.h, borderColor: k.color }}
             >
-              <span className="absolute top-full left-0 mt-0.5 rounded-sm px-1 font-mono text-[8px] whitespace-nowrap text-bg" style={{ background: k.color }}>
+              <span className="absolute top-full left-0 mt-0.5 rounded-sm px-1 font-mono text-[8px] whitespace-nowrap text-cream" style={{ background: k.color }}>
                 {Math.round(k.w)} × {Math.round(k.h)}
               </span>
             </div>
@@ -197,7 +197,7 @@ export default function EnjambreQueConstruye() {
               <svg width="12" height="12" viewBox="0 0 16 16">
                 <path d="M1 1L6 14L8.5 8.5L14 6L1 1Z" fill={AGENTES[a].color} />
               </svg>
-              <span className="absolute top-2.5 left-2.5 rounded px-1 text-[8px] font-semibold whitespace-nowrap text-bg" style={{ background: AGENTES[a].color }}>
+              <span className="absolute top-2.5 left-2.5 rounded px-1 text-[8px] font-semibold whitespace-nowrap text-cream" style={{ background: AGENTES[a].color }}>
                 {AGENTES[a].nombre}
               </span>
             </div>
