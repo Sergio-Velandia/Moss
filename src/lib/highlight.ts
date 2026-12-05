@@ -21,8 +21,19 @@ const getHighlighter = () =>
     engine: createJavaScriptRegexEngine(),
   }))
 
+// Lenguajes que solo usan algunas guías: se cargan la primera vez que una los pide, no con el resaltador
+const bajoDemanda: Record<string, () => Promise<unknown>> = {
+  csharp: () => import('shiki/langs/csharp.mjs'),
+  dax: () => import('shiki/langs/dax.mjs'),
+  powerquery: () => import('shiki/langs/powerquery.mjs'),
+}
+
 export async function highlight(code: string, lang: string): Promise<string> {
   const h = await getHighlighter()
+  const cargar = bajoDemanda[lang]
+  if (cargar && !h.getLoadedLanguages().includes(lang)) {
+    await h.loadLanguage(cargar() as Parameters<HighlighterCore['loadLanguage']>[0])
+  }
   // Genera variables CSS para los dos temas (--shiki-light / --shiki-dark); index.css elige según el tema activo
   return h.codeToHtml(code, {
     lang,
