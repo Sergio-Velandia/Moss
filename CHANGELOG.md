@@ -12,6 +12,9 @@ El campo `version` de `package.json` siempre coincide con la última versión pu
 
 ## [Sin publicar]
 
+### Cambiado
+- Ficha del **hub de sergio-velandia.dev** actualizada a la v0.4.0: la portada se construye mientras bajas, con doce cursores con nombre de nodo de n8n que arrastran cuadros de selección, el color propio de cada proyecto y ninguna librería.
+
 ## [1.21.0] - 2026-12-05
 
 **Una tanda nueva: Power BI, C# y .NET, y un enjambre.** Las nueve guías de esta tanda son **guías de estudio**: salen de la documentación oficial de Microsoft, con datos ficticios, y lo dicen arriba, porque todavía no vienen de un proyecto publicado.
